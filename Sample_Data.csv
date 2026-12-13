@@ -1,0 +1,8 @@
+RecordType,Individual,Identifier_or_Code,Name_or_Title,Relationship
+Course,Programming_I,CS101,Programming I,
+Course,Programming_II,CS102,Programming II,hasPrerequisite -> Programming_I
+Course,Mathematics_I,MATH101,Math 1,
+Course,Mathematics_II,MATH102,Math 2,hasPrerequisite -> Mathematics_I
+Student,Student_Alice,STU001,Alice Hassan,hasCompletedCourse -> Programming_I
+Student,Student_Sara,STU002,Sara Ali,hasCompletedCourse -> Programming_I
+Student,Student_Omar,STU003,Omar Samir,hasCompletedCourse -> Mathematics_I
